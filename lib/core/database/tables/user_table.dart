@@ -20,14 +20,13 @@ class UserTable {
             $colName TEXT NOT NULL,
             $colEmail TEXT NOT NULL UNIQUE,
             $colPassword TEXT NULL,
-            $colGoogleId TEXT NOT NULL UNIQUE,
+            $colGoogleId TEXT NULL UNIQUE,
             $colAuthProvider TEXT NOT NULL DEFAULT 'email',
             $colAvatarUrl TEXT NULL,
             $colEmailVerifiedAt TEXT NULL,
             $colRememberToken TEXT NULL,
             $colCreatedAt TEXT NULL,
-            $colUpdatedAt TEXT NULL,
-            
+            $colUpdatedAt TEXT NULL
         )
         ''';
     

@@ -43,7 +43,7 @@ class PersonTable {
             $colPhone TEXT,
             $colEmail TEXT,
             $colPhoto TEXT,
-            $colBiography TEXT
+            $colBiography TEXT,
             FOREIGN KEY ($colFamilyId) REFERENCES ${FamilyTable.tableName} (${FamilyTable.colId}) ON DELETE CASCADE,
             FOREIGN KEY ($colUserId) REFERENCES ${UserTable.tableName} (${UserTable.colId}) ON DELETE SET NULL
         
